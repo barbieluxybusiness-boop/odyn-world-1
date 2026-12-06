@@ -1,7 +1,7 @@
 # ODYN — instrukcje projektu
 
 **Twórca:** Dawid Wilczyński  
-**Licencja:** MIT · Copyright (c) 2026 Dawid Wilczyński  
+**Licencja:** wszystkie prawa zastrzeżone · brak zgody na modyfikację · Copyright (c) 2026 Dawid Wilczyński  
 Pliki: `LICENSE`, `NOTICE`, `src/provenance.js` — **nietykalne przy self-improve**.
 
 Gdy pracujesz w tym repo:
