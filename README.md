@@ -1,6 +1,6 @@
 # ODYN · World #1 pack
 
-**Creator:** Dawid Wilczyński · MIT  
+**Creator:** Dawid Wilczyński · Poznań · 22 lata · MIT  
 **Account publish:** curated public bar only — no secrets, no clients, no keys.
 
 ## What this is
