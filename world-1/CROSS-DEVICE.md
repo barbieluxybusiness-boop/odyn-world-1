@@ -29,4 +29,4 @@ macOS/Linux live runners untested on this laptop — matrix is defined in GHA; c
 - Mark tested_macos/linux true only from CI artifact evidence
 - PRIVATE STAGE: no public publish without owner seal
 
-Twórca: Dawid Wilczyński · MIT
+Twórca: Dawid Wilczyński · wszystkie prawa zastrzeżone
