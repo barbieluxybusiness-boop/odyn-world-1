@@ -43,7 +43,7 @@ To nie są lokalne wagi w `~/.odyn`. To oferty xAI / routery. ODYN **nie może**
 
 ## Capability (skrót)
 - tools ~72 · skills ~84 · multi-agent roles OK
-- immutable: trust.js · provenance Dawid Wilczyński MIT
+- immutable: trust.js · provenance Dawid Wilczyński · wszystkie prawa zastrzeżone
 - FRUGAL / rate pressure: szanować; moc na work, nie na spam
 
 ## Next (gdy ruszamy „operację hshs”)
@@ -52,4 +52,4 @@ To nie są lokalne wagi w `~/.odyn`. To oferty xAI / routery. ODYN **nie może**
 3. Opcja B: odpalić Ollama + `ALLOW_OLLAMA=1` tylko pod bulk/crisis (kanon hybrid).
 4. Opcja C: wave improve na weakest bar (cross_device / multi_agent) = realny lift rangi.
 
-Twórca: Dawid Wilczyński · MIT
+Twórca: Dawid Wilczyński · wszystkie prawa zastrzeżone
