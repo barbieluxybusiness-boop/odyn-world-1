@@ -1,6 +1,6 @@
 # ODYN WORLD #1 — Manifesto
 
-**Twórca:** Dawid Wilczyński (MIT) · **Ambition lock:** 2026-09-01  
+**Twórca:** Dawid Wilczyński (wszystkie prawa zastrzeżone) · **Ambition lock:** 2026-09-01  
 **Cel:** numer 1 na świecie w **praktyce operatora-peer** na maszynie usera — nie slogan, nie fake AGI.
 
 ---
