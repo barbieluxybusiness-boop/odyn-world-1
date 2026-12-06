@@ -14,4 +14,4 @@
 | Memory recall | 1 |
 | SWE-lite sandbox | 0 |
 
-Twórca: Dawid Wilczyński · MIT
+Twórca: Dawid Wilczyński · wszystkie prawa zastrzeżone
