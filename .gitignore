@@ -1,0 +1,11 @@
+.env
+.env.*
+**/*secret*
+**/*token*
+**/*credential*
+**/OWNER-SEAL*
+**/*.pem
+**/*.key
+.DS_Store
+Thumbs.db
+*.log

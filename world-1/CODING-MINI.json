@@ -1,0 +1,209 @@
+{
+  "ts": "2026-12-06T22:10:10.947Z",
+  "suite": "coding-mini",
+  "mode": "solution",
+  "green": true,
+  "passed": 24,
+  "failed": 0,
+  "total": 24,
+  "pct": 100,
+  "avgMs": 8,
+  "totalMs": 413,
+  "concurrency": 1,
+  "filter": null,
+  "only": null,
+  "results": [
+    {
+      "id": "01-sum-range",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 7,
+      "error": null
+    },
+    {
+      "id": "02-safe-json",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 4,
+      "error": null
+    },
+    {
+      "id": "03-clamp",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 5,
+      "error": null
+    },
+    {
+      "id": "04-unique",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 5,
+      "error": null
+    },
+    {
+      "id": "05-slugify",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 5,
+      "error": null
+    },
+    {
+      "id": "06-retry-count",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 4,
+      "error": null
+    },
+    {
+      "id": "07-multi-math",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 6,
+      "error": null
+    },
+    {
+      "id": "08-path-join",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 4,
+      "error": null
+    },
+    {
+      "id": "09-group-by",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 6,
+      "error": null
+    },
+    {
+      "id": "10-deep-get",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 6,
+      "error": null
+    },
+    {
+      "id": "11-debounce-ms",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 69,
+      "error": null
+    },
+    {
+      "id": "12-memoize",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 4,
+      "error": null
+    },
+    {
+      "id": "13-stack",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 4,
+      "error": null
+    },
+    {
+      "id": "14-once",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 4,
+      "error": null
+    },
+    {
+      "id": "15-multi-str",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 7,
+      "error": null
+    },
+    {
+      "id": "16-partition",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 5,
+      "error": null
+    },
+    {
+      "id": "17-range",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 4,
+      "error": null
+    },
+    {
+      "id": "18-multi-stats",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 6,
+      "error": null
+    },
+    {
+      "id": "19-multi-kv",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 8,
+      "error": null
+    },
+    {
+      "id": "20-multi-pipeline",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 6,
+      "error": null
+    },
+    {
+      "id": "21-multi-router",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 8,
+      "error": null
+    },
+    {
+      "id": "22-multi-merge",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 8,
+      "error": null
+    },
+    {
+      "id": "23-nullish-default",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 4,
+      "error": null
+    },
+    {
+      "id": "24-unicode-chars",
+      "ok": true,
+      "broken_red": true,
+      "fixed_green": true,
+      "ms": 4,
+      "error": null
+    }
+  ]
+}

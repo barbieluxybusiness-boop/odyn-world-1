@@ -1,0 +1,140 @@
+{
+  "ts": "2026-12-06T04:01:18.064Z",
+  "score": 0.9,
+  "host": {
+    "family": "win32",
+    "arch": "x64",
+    "node": "v24.16.0",
+    "shell": "powershell.exe",
+    "tested_here": true,
+    "tested_macos": false,
+    "tested_linux": false,
+    "gha_matrix_defined": true,
+    "gha_rsi_step": true
+  },
+  "portable_core": {
+    "ts": "2026-12-06T04:01:18.062Z",
+    "platform": "win32",
+    "arch": "x64",
+    "family": "win32",
+    "node": "24.16.0",
+    "hostname": "RAMZES",
+    "paths": {
+      "home": "~",
+      "odynHome": "~/.odyn",
+      "desktop": "~/Desktop"
+    },
+    "shell": "powershell.exe",
+    "core": {
+      "node_runtime": true,
+      "fs_tools": true,
+      "shell": true,
+      "web_fetch": true,
+      "multi_agent": true,
+      "brain_memory": true,
+      "skills": true,
+      "self_evolve": true,
+      "verify_work": true
+    },
+    "host": {
+      "companion_overlay": true,
+      "companion_http": true,
+      "elevated_admin": true,
+      "clipboard": true,
+      "open_path": true,
+      "mail_imap": false,
+      "obs_websocket": true,
+      "auth_oauth_file": true
+    },
+    "scores": {
+      "core": 1,
+      "host": 0.875,
+      "portable": 0.969
+    },
+    "release_note": "Core portable — ship CLI everywhere Node runs; host extras progressive."
+  },
+  "files": [
+    {
+      "rel": "package.json",
+      "ok": true,
+      "bytes": 3852
+    },
+    {
+      "rel": "bin/odyn.js",
+      "ok": true,
+      "bytes": 20201
+    },
+    {
+      "rel": "src/agent.js",
+      "ok": true,
+      "bytes": 44641
+    },
+    {
+      "rel": "src/runtime-platform.js",
+      "ok": true,
+      "bytes": 5315
+    },
+    {
+      "rel": "src/trust.js",
+      "ok": true,
+      "bytes": 6192
+    },
+    {
+      "rel": "src/portable-smoke.js",
+      "ok": true,
+      "bytes": 3509
+    },
+    {
+      "rel": "src/rsi-kernel.js",
+      "ok": true,
+      "bytes": 25307
+    },
+    {
+      "rel": "src/cross-device-matrix.js",
+      "ok": true,
+      "bytes": 4588
+    },
+    {
+      "rel": "LICENSE",
+      "ok": true,
+      "bytes": 1074
+    },
+    {
+      "rel": "NOTICE",
+      "ok": true,
+      "bytes": 1440
+    },
+    {
+      "rel": "scripts/smoke-release.mjs",
+      "ok": true,
+      "bytes": 3331
+    },
+    {
+      "rel": "scripts/_smoke_rsi.mjs",
+      "ok": true,
+      "bytes": 1250
+    },
+    {
+      "rel": "install.sh",
+      "ok": true,
+      "bytes": 906
+    },
+    {
+      "rel": "install.ps1",
+      "ok": true,
+      "bytes": 954
+    }
+  ],
+  "filesOk": true,
+  "gha": {
+    "path": ".github/workflows/ci-portable.yml",
+    "matrix": true,
+    "rsi": true
+  },
+  "honest": "macOS/Linux live runners untested on this laptop — matrix is defined in GHA; claim ship only after green artifacts",
+  "next": [
+    "Owner: enable GHA on push or workflow_dispatch → collect ubuntu/mac/win green",
+    "Mark tested_macos/linux true only from CI artifact evidence",
+    "PRIVATE STAGE: no public publish without owner seal"
+  ]
+}

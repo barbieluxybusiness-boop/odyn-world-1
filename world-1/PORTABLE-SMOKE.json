@@ -1,0 +1,75 @@
+{
+  "ts": "2026-12-06T04:01:18.067Z",
+  "ok": true,
+  "score": 1,
+  "private": true,
+  "family": "win32",
+  "checks": [
+    {
+      "id": "package_engines",
+      "ok": true,
+      "detail": "node>=18"
+    },
+    {
+      "id": "install_sh",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "install_ps1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "bin_odyn",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "runtime_platform",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "gha_workflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "install_sh_shebang",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "install_sh_node",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "portable_core",
+      "ok": true,
+      "detail": "{\"ok\":true,\"missing\":[],\"matrix\":{\"ts\":\"2026-12-06T04:01:18.067Z\",\"platform\":\"win32\",\"arch\":\"x64\",\"family\":\"win32\",\"node\":\"24.16.0\",\"hostname\":\"RAMZES\",\"paths\":{\"home\":\"~\",\"odynHome\":\"~/.odyn\",\"desktop\":\"~/Desktop\"},\"shell\":\"powershell.exe\",\"core\":{\"node_runtime\":true,\"fs_tools\":true,\"shell\":true,\"web_fetch\":true,\"multi_agent\":true,\"brain_memory\":true,\"skills\":true,\"self_evolve\":true,\"verify_work\":true},\"host\":{\"companion_overlay\":true,\"companion_http\":true,\"elevated_admin\":true,\"clipboard\":true,\"open_path\":true,\"mail_imap\":false,\"obs_websocket\":true,\"auth_oauth_file\":true},\"scores\":{\"core\":1,\"host\":0.875,\"portable\":0.969},\"release_note\":\"Core portable — ship CLI everywhere Node runs; host extras progressive.\"}}"
+    },
+    {
+      "id": "os_family",
+      "ok": true,
+      "detail": "win32"
+    },
+    {
+      "id": "default_shell",
+      "ok": true,
+      "detail": "powershell.exe"
+    },
+    {
+      "id": "display_path",
+      "ok": true,
+      "detail": "~/odyn/src"
+    },
+    {
+      "id": "ux_home_rel",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "failed": []
+}

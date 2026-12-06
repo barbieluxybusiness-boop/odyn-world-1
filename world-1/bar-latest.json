@@ -1,0 +1,138 @@
+{
+  "ts": "2026-12-06T22:10:27.771Z",
+  "avg": 0.929,
+  "primaryAvg": 0.93,
+  "ambition": "WORLD_#1_OPERATOR",
+  "weakest": [
+    {
+      "id": "cross_device_release",
+      "score": 0.9,
+      "title": "Cross-device portable core (win/mac/linux ship)"
+    },
+    {
+      "id": "multi_agent",
+      "score": 0.92,
+      "title": "Multi-agent parallel + contracts"
+    },
+    {
+      "id": "persistent_memory",
+      "score": 0.92,
+      "title": "Persistent memory + skills + brain"
+    }
+  ],
+  "strongest": [
+    {
+      "id": "tool_loop_disk",
+      "score": 0.96,
+      "title": "Tool loop + real disk/shell"
+    },
+    {
+      "id": "security_trust",
+      "score": 0.95,
+      "title": "Trust boundaries + client data integrity"
+    },
+    {
+      "id": "self_evolve",
+      "score": 0.94,
+      "title": "Self-evolve code+skills same session"
+    }
+  ],
+  "arenas": [
+    {
+      "id": "tool_loop_disk",
+      "title": "Tool loop + real disk/shell",
+      "vs": "ChatGPT/Grok bare chat",
+      "score": 0.96,
+      "evidence": "tools.js + shell + verify + coding_mini/brain_promote/world_bar/companion_health tools"
+    },
+    {
+      "id": "multi_agent",
+      "title": "Multi-agent parallel + contracts",
+      "vs": "Cursor subagents / Claude teams",
+      "score": 0.92,
+      "evidence": "runParallelWaves + parallelBudget 2-8 + reTask + critic/refine + SINGLE-WRITER"
+    },
+    {
+      "id": "persistent_memory",
+      "title": "Persistent memory + skills + brain",
+      "vs": "Mem0/Letta/session-only agents",
+      "score": 0.92,
+      "evidence": "~/.odyn memory/self/brain/skills + brain-promote + decision-trees (rsi-bounded) + cortex quality gate"
+    },
+    {
+      "id": "self_evolve",
+      "title": "Self-evolve code+skills same session",
+      "vs": "Most commercial agents (static product)",
+      "score": 0.94,
+      "evidence": "rsi STATE gen=13 bestCompound=0.992 + tool rsi + hold-out"
+    },
+    {
+      "id": "multi_domain_ops",
+      "title": "Multi-domain ops (job/mail/biz/ezoteryka/media)",
+      "vs": "Code-only IDE agents",
+      "score": 0.92,
+      "evidence": "skills + mail_* + client_readings + generate_image"
+    },
+    {
+      "id": "body_companion",
+      "title": "Laptop body / companion operator",
+      "vs": "All cloud IDEs",
+      "score": 0.92,
+      "evidence": "companion-health + companion-watchdog soft restart + body freemem"
+    },
+    {
+      "id": "harness_depth",
+      "title": "Harness depth (plan/FS-context/spec/guard)",
+      "vs": "Claude Code / Manus harness",
+      "score": 0.94,
+      "evidence": "planMission + coding-harness mini SWE + recite + traj + epistemic + blackboard + golden + CI p7"
+    },
+    {
+      "id": "reliability_verify",
+      "title": "Verify-before-done reliability",
+      "vs": "Vibe agents that claim done",
+      "score": 0.94,
+      "evidence": "P6 turn-done-audit + trackEditedPaths + post-edit verify + done-gate + fail amplify + verify_work peerLine"
+    },
+    {
+      "id": "failover_crisis",
+      "title": "Provider failover / crisis-proof",
+      "vs": "Single-vendor lock-in tools",
+      "score": 0.93,
+      "evidence": "crisis-drill dry-run ladder + failover-probe + playbook + CI failover smoke — local_ok progressive"
+    },
+    {
+      "id": "security_trust",
+      "title": "Trust boundaries + client data integrity",
+      "vs": "Agents that over-reach FS",
+      "score": 0.95,
+      "evidence": "trust.js + leak-guard publish/export block + owner-consent private stage"
+    },
+    {
+      "id": "speed_batch",
+      "title": "Speed: batch + hotpath + 1-turn close",
+      "vs": "Slow multi-turn chat agents",
+      "score": 0.92,
+      "evidence": "speed.js v4.9.4 + rsi intent hotpath + PARALLEL_SAFE + improve:next + tool caps"
+    },
+    {
+      "id": "cross_device_release",
+      "title": "Cross-device portable core (win/mac/linux ship)",
+      "vs": "Single-OS locked tools / cloud-only agents",
+      "score": 0.9,
+      "evidence": "CROSS-DEVICE.json score=0.9 gha_matrix=true rsi_step=true · honest untested mac/linux live"
+    },
+    {
+      "id": "swe_bench_pure",
+      "title": "Pure SWE-bench coding benchmark",
+      "vs": "Claude Code / Codex peak",
+      "score": 0.92,
+      "evidence": "coding-mini green 24/24 + RSI hold-out — still not full SWE-bench"
+    }
+  ],
+  "live_overrides": [
+    "cross_device_release",
+    "self_evolve",
+    "swe_bench_pure"
+  ]
+}

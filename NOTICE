@@ -1,0 +1,36 @@
+ODYN
+====
+
+Copyright (c) 2026 Dawid Wilczyński
+
+Twórca, autor i wyłączny właściciel projektu: Dawid Wilczyński.
+
+## IP w jednym zdaniu
+Projekt ODYN (agent, kod, skills, ~/.odyn, marka, praca operatorska) należy do
+Dawida Wilczyńskiego. Backend LLM (np. xAI / Grok) jest osobnym serwisem i
+NIE jest właścicielem ODYNa. Zbieranie informacji przez dostawcę API nie
+przenosi praw do projektu ODYN na xAI ani inną firmę.
+
+## Dwie warstwy praw (nie mylić)
+
+1) **Kod silnika** (repo CLI / tool'e): licencja MIT — zob. plik LICENSE.
+   Zachowaj ten NOTICE oraz LICENSE przy dystrybucji, forku i samoulepszaniu kodu.
+
+2) **Marka i materiały publiczne** (ODYN™, ODYN AI™, Pink Ops, odyn.ai,
+   design strony, intro, copy pakietów): **All Rights Reserved**.
+   To NIE jest MIT. Zakaz klonów i podszywania — zob. LEGAL/ w repo
+   oraz https://odyn.ai/legal.html
+
+3) **Dane lokalne i klientki** (~/.odyn brain/self, client_readings, maile):
+   poufne / wyłączne u operatora — nie open source, nie do trenowania publicznego.
+
+Kanoniczny opis IP w kodzie: src/provenance.js (IP_OWNERSHIP) · LEGAL/IP-OWNERSHIP.md
+
+Strona: https://odyn.ai/
+Kontakt IP / właściciel: Dawid Wilczyński
+Telefon: +48 880 030 934
+E-mail: barbieluxy.business@gmail.com
+Miasto: Poznań, Polska
+Adres: ul. Pułtuska 17, Poznań
+Dane wrażliwe (PESEL): tylko ~/.odyn/legal/OWNER-IDENTITY-PRIVATE.md
+Kanoniczny kontakt w repo: LEGAL/OWNER-CONTACT.md
