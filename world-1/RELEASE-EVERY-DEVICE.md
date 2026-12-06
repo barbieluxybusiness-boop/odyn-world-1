@@ -64,4 +64,4 @@ EVERY DEVICE = portable CORE (agent+tools+memory+skills+evolve)
 ```
 Core must boot on win/mac/linux with only Node 18+. Host features degrade gracefully.
 
-Twórca: Dawid Wilczyński · MIT · trust.js nietykalny
+Twórca: Dawid Wilczyński · wszystkie prawa zastrzeżone · trust.js nietykalny
