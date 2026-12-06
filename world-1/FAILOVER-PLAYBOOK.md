@@ -23,4 +23,4 @@ verdict: failover depth OK (≥2 rungs)
 - Skill: crisis-failover-md
 - Probe: node -e "import('./src/failover-probe.js').then(m=>m.probeFailoverChain().then(console.log))"
 
-Twórca: Dawid Wilczyński · MIT
+Twórca: Dawid Wilczyński · wszystkie prawa zastrzeżone
