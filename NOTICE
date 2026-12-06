@@ -13,8 +13,8 @@ przenosi praw do projektu ODYN na xAI ani inną firmę.
 
 ## Dwie warstwy praw (nie mylić)
 
-1) **Kod silnika** (repo CLI / tool'e): licencja MIT — zob. plik LICENSE.
-   Zachowaj ten NOTICE oraz LICENSE przy dystrybucji, forku i samoulepszaniu kodu.
+1) **Ten publiczny pakiet:** wszystkie prawa zastrzeżone. Zob. LICENSE.
+   Brak zgody na modyfikację, fork i utwory zależne.
 
 2) **Marka i materiały publiczne** (ODYN™, ODYN AI™, Pink Ops, odyn.ai,
    design strony, intro, copy pakietów): **All Rights Reserved**.
