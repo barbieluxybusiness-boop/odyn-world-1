@@ -28,4 +28,4 @@ cross_device 0.9 · multi_agent 0.92 · persistent_memory 0.92
 ## Privacy
 live-coding: private · no public publish · no network export of solver path
 
-Twórca: Dawid Wilczyński · MIT
+Twórca: Dawid Wilczyński · wszystkie prawa zastrzeżone
