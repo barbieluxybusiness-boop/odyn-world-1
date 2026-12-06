@@ -25,4 +25,4 @@
 | swe_lite | FAIL | gemini_agent | 21285 | (brak final) |
 
 Claude/Sakana DNA: tool loop, plan-worker-critic, progress artifacts, adversarial verify, self-evolve.
-Twórca: Dawid Wilczyński · MIT · Gemini API only tests
+Twórca: Dawid Wilczyński · wszystkie prawa zastrzeżone · Gemini API only tests
