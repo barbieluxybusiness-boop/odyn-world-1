@@ -33,4 +33,4 @@ mode: solution · avgMs: 8 · totalMs: 413
 ## Loop
 broken → tests RED → solution/workspace → tests GREEN → metrics
 
-Twórca: Dawid Wilczyński · MIT
+Twórca: Dawid Wilczyński · wszystkie prawa zastrzeżone
