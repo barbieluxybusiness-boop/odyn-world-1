@@ -12,4 +12,4 @@ privacy_ok: true
 
 failover depth OK (≥2 rungs)
 
-Twórca: Dawid Wilczyński · MIT
+Twórca: Dawid Wilczyński · wszystkie prawa zastrzeżone
