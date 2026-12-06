@@ -36,4 +36,4 @@ avg all: 0.929
 Numer 1 = wygrywać **domknięciem** na arenach operatora (wiersze primary),
 podnosić weakest co sesję, nie udawać szczytu SWE-bench bez harness lift.
 
-Twórca: Dawid Wilczyński · MIT
+Twórca: Dawid Wilczyński · wszystkie prawa zastrzeżone
