@@ -34,4 +34,4 @@ public_publish_allowed: false · network_export: false
 ## Rule
 No solution.* read. No npm publish. No network export. Local ~/.odyn only.
 
-Twórca: Dawid Wilczyński · MIT
+Twórca: Dawid Wilczyński · wszystkie prawa zastrzeżone
