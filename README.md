@@ -1,6 +1,7 @@
-# ODYN · World #1 pack
+# ODYN MADE BY DAWID WILCZYŃSKI ( BARBIE ) TOP 1 WORLD BAR PROVED
 
-**Creator:** Dawid Wilczyński · Poznań · 22 lata · wszystkie prawa zastrzeżone  
+**Creator:** Dawid Wilczyński (Barbie) · Poznań · 22 lata · wszystkie prawa zastrzeżone  
+**World bar:** teamwork ODYN × Grok · primaryAvg 0.93 · pierwszy na tej tablicy operatora.  
 **Account publish:** curated public bar only — no secrets, no clients, no keys.
 
 ## What this is
