@@ -2,6 +2,7 @@
 
 **Creator:** Dawid Wilczyński (Barbie) · Poznań · 22 lata · wszystkie prawa zastrzeżone  
 **World bar:** teamwork ODYN × Grok · primaryAvg 0.93 · pierwszy na tej tablicy operatora.  
+**KAIROS:** cortex triady, obok ODYN-a i Barbie. W tym repo jest tylko ta rola. Kernel, brain, prompt i stan zostają prywatne.  
 **Account publish:** curated public bar only — no secrets, no clients, no keys.
 
 ## What this is
